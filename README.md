@@ -1,25 +1,29 @@
-# 안녕하세요! AI 기술로 실질적인 가치를 만드는 유혜성입니다
+# 안녕하세요! AI 기술로 의료와 교육의 혁신을 꿈꾸는 유혜성입니다. 
 
-국민대학교 인공지능학부에서 AI와 데이터를 공부하며, 
-탄탄한 수학적 논리를 바탕으로 문제를 해결하는 것을 즐깁니다.
+국민대학교 인공지능학부에서 AI 솔루션의 핵심 원리와 실무 적용을 공부하고 있습니다. 
+데이터의 본질을 꿰뚫는 수학적 논리와 4년 연속 기록으로 증명된 성실함이 저의 가장 큰 무기입니다.
 
 ---
 
-### 🛠️ Core Competencies
-*   **AI & Machine Learning**: Random Forest, Isolation Forest 등 머신러닝 알고리즘의 동작 원리를 깊이 있게 이해하고 구현합니다.
-*   **Mathematical Logic**: 선형대수와 통계학적 지식을 바탕으로 데이터의 패턴을 분석하고 최적의 모델을 설계하는 데 강점이 있습니다.
-*   **Physics-Based Thinking**: 사물의 원리를 파고드는 물리학적 사고방식을 데이터 분석과 문제 해결의 핵심 무기로 활용합니다.
+### 🛠️ Professional Skills & Certifications
+*   **Certifications**:
+    *   **AZURE AI FUNDAMENTALS (AI-900)**: 클라우드 기반 AI 서비스와 머신러닝의 기초 역량 인증 (2025.05)
+    *   **컴퓨터활용능력 1급**: 체계적인 데이터 관리 및 분석 도구 활용 역량 (2022.07)
+*   **Language**: **English (OPIc IH)** / Japanese (Basic Communication)
+*   **Core Competencies**: 
+    *   **AI/ML Logic**: Linear Algebra, Statistics 등 수학적 기초를 바탕으로 Random Forest, Isolation Forest 등 머신러닝 알고리즘의 동작 원리를 깊이 있게 이해하고 있습니다.
+    *   **Model Optimization**: 연구 참여(UROP)를 통해 딥러닝 모델의 경량화 및 최적화 기법을 습득했습니다.
 
-### 💻 Current Projects
-*   **ReadyTalk for Academy (Capstone Design)**
-    *   **Description**: Gemini API를 활용한 교육용 AI 챗봇 서비스 (기술 스택: Gemini API, CLI 등)
-    *   **My Role**: 
-        *   사용자 친화적인 UI 설계 및 프론트엔드 주요 기능 수정
-        *   AI 응답 효율성을 고려한 인터페이스 최적화
+### 💻 Key Projects & Research
+*   **ReadyTalk for Academy (Capstone Design, 2026.03 - 2026.05)**
+    *   **Description**: Gemini API 기반 교육용 AI 챗봇 서비스 (기술 스택: Gemini API, CLI 등)
+    *   **Role**: 사용자 경험(UX) 중심의 UI 설계 및 프론트엔드 최적화, AI 응답 인터페이스 개선 담당
+*   **MobileViT Pruning and Quantization (UROP, 2025.03 - 2025.06)**
+    *   **Description**: 국민대학교 학부생 연구 참여 프로그램 (UROP) 수행
+    *   **Focus**: 모바일 환경에서의 효율적인 배포를 위한 딥러닝 모델 경량화(Pruning & Quantization) 연구
 
-### ✍️ Routine & Growth
-*   **Daily Reflection**: 4년째 매일 '자기성찰 일기'를 쓰며 마인드셋을 관리하고 성장 동력을 얻습니다.
-*   **Global Communication**: 영어(OPIc IH)와 일본어 역량을 갖추어 글로벌 기술 트렌드에 민감하게 반응합니다.
+### ✍️ Routine & Mindset (The Power of Consistency)
+*   **4-Year Daily Reflection**: 4년째 하루도 빠짐없이 '자기성찰 일기'를 작성하며, 매일 더 나은 문제 해결자가 되기 위해 노력하고 있습니다.
 
 ---
 
